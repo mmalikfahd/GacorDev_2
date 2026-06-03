@@ -1,0 +1,139 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+.navbar-scrolled {
+  background: rgba(13, 13, 13, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(59, 130, 246, 0.15);
+}
+
+.navbar-logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #3B82F6;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+.navbar-logo-dot {
+  color: #F1F5F9;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.navbar-link {
+  color: #94A3B8;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 400;
+  transition: color 0.2s;
+  position: relative;
+}
+
+.navbar-link:hover {
+  color: #3B82F6;
+}
+
+.navbar-link-active {
+  color: #3B82F6;
+  font-weight: 600;
+}
+
+.navbar-link-active::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #3B82F6;
+  border-radius: 2px;
+}
+
+.navbar-actions {
+  display: none;
+  align-items: center;
+}
+
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: #F1F5F9;
+  font-size: 1.6rem;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.mobile-menu {
+  position: fixed;
+  top: 60px;
+  left: 0;
+  right: 0;
+  background: rgba(13, 13, 13, 0.95);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  padding: 20px 24px;
+  display: none;
+  flex-direction: column;
+  gap: 16px;
+  border-bottom: 1px solid rgba(59, 130, 246, 0.15);
+}
+
+.mobile-link {
+  color: #94A3B8;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.mobile-link-active {
+  color: #3B82F6;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .navbar-links {
+    display: none !important;
+  }
+
+  .navbar-actions {
+    display: flex !important;
+  }
+
+  .hamburger {
+    display: block !important;
+  }
+
+  .mobile-menu {
+    display: flex !important;
+  }
+
+  .navbar {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+}
+
+@media (min-width: 769px) {
+  .mobile-menu {
+    display: none !important;
+  }
+
+}
